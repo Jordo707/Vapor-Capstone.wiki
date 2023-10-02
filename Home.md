@@ -22,7 +22,7 @@
 Vapor is a clone of the popular online game distribution website Steam, developed by Valve Corporation. Vapor utilizes a Flask database and a React frontend in order to emulate an experience similar to steam. Users will be able to make use of a number of features, such as creating accounts, add games to their wish-lists and libraries, and leave reviews for games they own.
 
 ## <a name="database-schema"></a>Database Schema:
-![Vapor Schema](https://cdn.discordapp.com/attachments/880221705191161867/1158517378146127973/image.png?ex=651c88e3&is=651b3763&hm=5e37ed22c0fbddc9a49d9880a60cd9e14a9c81727e7822900c37666e54f39604&)
+![Vapor Schema](https://cdn.discordapp.com/attachments/641440669554049034/1158544129425412146/image.png?ex=651ca1cd&is=651b504d&hm=2e57711d604aa42e404047749eb611efc8cb4ed9fc9dcadf72750b82291561b6&)
 
 ## <a name="features"></a>Features:
 
